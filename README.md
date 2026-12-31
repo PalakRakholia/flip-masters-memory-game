@@ -50,5 +50,5 @@ Production branch: main
 1. Clone the repository:
 
    ```bash
-   git clone [https://github.com/PalakRakholia/flip-masters-memory-game.git]
+   git clone https://github.com/PalakRakholia/flip-masters-memory-game.git
    ```
