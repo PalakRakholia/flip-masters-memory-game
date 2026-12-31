@@ -4,6 +4,11 @@
     justify-content: center;
 }
 
+.heading {
+    display: flex;
+    justify-content: space-around;
+}
+
 #card-container {
     display: grid;
     grid-template-columns: repeat(4, 120px);
