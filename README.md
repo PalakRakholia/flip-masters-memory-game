@@ -38,6 +38,13 @@ Flip Masters is a memory matching game where players flip cards to find matching
 - **Database:** [SQLite]
 - **Version Control:** Git and GitHub
 
+## Deployment
+
+The frontend is deployed using Vercel.
+
+Development branch: feature/card-component
+Production branch: main
+
 ## How to Run the Project
 
 1. Clone the repository:
