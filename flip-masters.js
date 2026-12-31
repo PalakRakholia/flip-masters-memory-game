@@ -4,6 +4,9 @@ const pictures = [
   { name: "star", image: "images/Star.jpg" },
   { name: "moon", image: "images/Sun.jpg" },
   { name: "sun", image: "images/Moon.jpg" },
+  { name: "astronaut", image: "images/Astronaut.png" },
+  { name: "earth", image: "images/Earth.jpg" },
+  { name: "saturn", image: "images/Saturn.jpg" },
 ];
 
 const cards = [...pictures, ...pictures];
