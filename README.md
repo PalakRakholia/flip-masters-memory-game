@@ -4,7 +4,7 @@
 
 ## About the Project
 
-Flip Masters is a memory matching game where players flip cards to find matching pairs. The game helps improve memory and concentration while making learning fun.
+Flip Masters is a memory matching game where players flip cards to find matching pairs. The game helps improve memory and concentration while making learning fun. Have fun playing with Game!
 
 ## Features
 
@@ -22,6 +22,7 @@ Flip Masters is a memory matching game where players flip cards to find matching
 2. Click another card.
 3. Try to find matching pairs.
 4. Match all pairs to win!
+
 
 <!--
 ## Game Levels
